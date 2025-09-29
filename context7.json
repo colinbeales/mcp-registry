@@ -1,0 +1,13 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Context7",
+    "description": "Remote Context7.",
+    "version": "1.0"
+  },
+  "servers": [
+    {
+      "url": "https://mcp.context7.com/mcp"
+    }
+  ]
+}
