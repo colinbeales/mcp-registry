@@ -1,0 +1,16 @@
+{
+  "servers": [
+    {
+      "id": "context7",
+      "name": "Context7",
+      "description": "Context7 MCP pulls up-to-date, version-specific documentation and code examples straight from the source — and places them directly into your prompt",
+      "manifest_url": "https://colinbeales.github.io/mcp-registry/context7.json",
+      "categories": ["code", "devops", "github"],
+      "version": "1.0.0",
+      "release_date": "2025-09-01T00:00:00Z",
+      "latest": true
+    }
+  ],
+  "total_count": 1,
+  "updated_at": "2025-09-09T12:00:00Z"
+}
